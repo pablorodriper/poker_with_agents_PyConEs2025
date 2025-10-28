@@ -1,0 +1,4 @@
+.env
+*.pyc
+*.egg-info
+*poker_game.log
